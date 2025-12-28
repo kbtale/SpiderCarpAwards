@@ -1,0 +1,1527 @@
+export const awardsData = [
+  {
+    category: "Mejor Mod",
+    candidates: [
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Gotti",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Brian",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Juampi",
+        img: "assets/images/juampi.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Clip",
+    candidates: [
+      {
+        name: "TikTok Fede",
+        img: "assets/images/tiktok fede.avif",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Gustav",
+        img: "assets/images/gustav.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Otamendi",
+        img: "assets/images/otamendi.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Futfactos",
+        img: "assets/images/futfactos.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Maduro Héroe",
+        img: "assets/images/Maduro_héroe.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Vip",
+    candidates: [
+      {
+        name: "Reni",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Pimpe",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer Revelación",
+    candidates: [
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Casla",
+        img: "assets/images/casla.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Pimpe",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Pelotudo",
+    candidates: [
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Rafa",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Fiel",
+    candidates: [
+      {
+        name: "Reni",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Casla",
+        img: "assets/images/casla.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Donador",
+    candidates: [
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Mili",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Joseph",
+        img: "assets/images/joseph.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Juampi",
+        img: "assets/images/juampi.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Pajero",
+    candidates: [
+      {
+        name: "Joseph",
+        img: "assets/images/joseph.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Franquito",
+        img: "assets/images/franquito.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Discord",
+    candidates: [
+      {
+        name: "Gustav",
+        img: "assets/images/gustav.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Futbol y Menudencias",
+        img: "assets/images/futbol_y_menudencias.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "VAR Argentino",
+        img: "assets/images/var_argentino.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Julianismo",
+        img: "assets/images/julianismo.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Alejo Corra",
+        img: "assets/images/alejo_corra.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Donación",
+    candidates: [
+      {
+        name: "Joseph (9 minas)",
+        img: "assets/images/joseph.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Tale (13 subs)",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Juampi (500 bits)",
+        img: "assets/images/juampi.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Veiider (Bait)",
+        img: "assets/images/veiider.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Henry (Anónimas)",
+        img: "assets/images/henry.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Compañero Rocket",
+    candidates: [
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Gotti",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Nenazo",
+    candidates: [
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Llorón",
+    candidates: [
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Reni",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Adri",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Viewer NO River",
+    candidates: [
+      {
+        name: "Juampi",
+        img: "assets/images/juampi.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Casla",
+        img: "assets/images/casla.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Kings",
+        img: "assets/images/kings.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Cuervo",
+        img: "assets/images/cuervo.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Gracioso",
+    candidates: [
+      {
+        name: "Gotti",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Yisus",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Seca Nuca",
+    candidates: [
+      {
+        name: "Reni",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Clari",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Creador Contenido Fiel",
+    candidates: [
+      {
+        name: "Veiider",
+        img: "assets/images/veiider.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Henry",
+        img: "assets/images/henry.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facu",
+        img: "assets/images/facu.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Maceta",
+        img: "assets/images/maceta.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Pala",
+        img: "assets/images/pala.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Virgen",
+    candidates: [
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Álvaro",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Baitero",
+    candidates: [
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Veiider",
+        img: "assets/images/veiider.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Reni",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Gotti",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Henry",
+        img: "assets/images/henry.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Deku",
+    candidates: [
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Kevin",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Joseph",
+        img: "assets/images/joseph.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Rafa",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Sapardo (Gaga)",
+    candidates: [
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Rafa",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Alvaro",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Burro",
+    candidates: [
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Joseph",
+        img: "assets/images/joseph.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Alvaro",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Inteligente",
+    candidates: [
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Rosarito",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Adri",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Juampi",
+        img: "assets/images/juampi.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Kings",
+        img: "assets/images/kings.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Cuervo",
+        img: "assets/images/cuervo.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Desparecido",
+    candidates: [
+      {
+        name: "Yisus",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Taglia",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Orne",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Moxo",
+        img: "assets/images/moxo.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Mili",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Mauro",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Kuka",
+    candidates: [
+      {
+        name: "Jere",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Henry",
+        img: "assets/images/henry.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Adri",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Pesado",
+    candidates: [
+      {
+        name: "Reni",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Puto",
+    candidates: [
+      {
+        name: "Mati",
+        img: "assets/images/mati.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Joseph",
+        img: "assets/images/joseph.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Henry",
+        img: "assets/images/henry.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Facu",
+        img: "assets/images/facu.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Franquito",
+        img: "assets/images/franquito.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Jere",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Stream",
+    candidates: [
+      {
+        name: "Picado TV",
+        img: "assets/images/picadotv.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Auckland",
+        img: "assets/images/auckland.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Benfica",
+        img: "assets/images/benfica.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Gustav",
+        img: "assets/images/gustav.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "VAR Argentino",
+        img: "assets/images/var_argentino.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Hernan Uri y Juan",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Stream más Amargo",
+    candidates: [
+      {
+        name: "Post Super",
+        img: "assets/images/post_super.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Riestra",
+        img: "assets/images/riestra.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Lali",
+        img: "assets/images/lali.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Post Gimnasia",
+        img: "assets/images/post_gimnasia.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Eliminación Copa",
+        img: "assets/images/eliminacion_copa.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Hatewatch",
+    candidates: [
+      {
+        name: "Alianza Lima",
+        img: "assets/images/alianza_lima.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Benfica",
+        img: "assets/images/benfica.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Estudiantes Central",
+        img: "assets/images/estudiantes_central.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Independiente y Racing",
+        img: "assets/images/independiente_y_racing.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Rio Cuarto Madryn",
+        img: "assets/images/rio_cuarto_madryn.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Unboxing de Funko",
+    candidates: [
+      {
+        name: "Spidercat",
+        img: "assets/images/spidercat.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Spiderman Meme",
+        img: "assets/images/spiderman_meme.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Venom Spiderman",
+        img: "assets/images/venom_spiderman.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deadpool con Wolverine",
+        img: "assets/images/deadpool_con_wolverine.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Hulk Buster",
+        img: "assets/images/hulk_buster.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Momento Twittero",
+    candidates: [
+      {
+        name: "PDF",
+        img: "assets/images/pdf.svg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Dedeada",
+        img: "assets/images/dedeada.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Moretti",
+        img: "assets/images/moretti.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Boca Alianza",
+        img: "assets/images/boca_alianza.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Barracas",
+        img: "assets/images/barracas.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Partido visto en Stream",
+    candidates: [
+      {
+        name: "Independiente U de Chile",
+        img: "assets/images/independiente_u_de_chile.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Boca Benfica",
+        img: "assets/images/boca_benfica.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Racing Peñarol",
+        img: "assets/images/racing_penarol.avif",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "EDLP - Barracas",
+        img: "assets/images/edlp_barracas.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "EDLP - Racing",
+        img: "assets/images/edlp_racing.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Peor Partido visto en Stream",
+    candidates: [
+      {
+        name: "River Riestra",
+        img: "assets/images/river_riestra.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Final Lali",
+        img: "assets/images/final_lali.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Racing Cai",
+        img: "assets/images/racing_cai.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Final Libertadores",
+        img: "assets/images/final_libertadores.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Sudamericana",
+        img: "assets/images/sudamericana.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Pollera",
+    candidates: [
+      {
+        name: "Jere",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Facu",
+        img: "assets/images/facu.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Pala",
+        img: "assets/images/pala.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Adri",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Moxo",
+        img: "assets/images/moxo.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Veiider",
+        img: "assets/images/veiider.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Henry",
+        img: "assets/images/henry.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer Mejor Padre",
+    candidates: [
+      {
+        name: "Henry",
+        img: "assets/images/henry.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facu",
+        img: "assets/images/facu.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Juampi",
+        img: "assets/images/juampi.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Marrón",
+    candidates: [
+      {
+        name: "Pala",
+        img: "assets/images/pala.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Franquito",
+        img: "assets/images/franquito.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Joseph",
+        img: "assets/images/joseph.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Brian",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Informante River",
+    candidates: [
+      {
+        name: "Pala",
+        img: "assets/images/pala.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Facha",
+        img: "assets/images/facha.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Renzo",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Rodry",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Hernán",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Grillo",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer más Baneado",
+    candidates: [
+      {
+        name: "Gonza",
+        img: "assets/images/gonza.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Adri",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Deku",
+        img: "assets/images/deku.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Fede",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Bots",
+        img: "assets/images/bots.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Viewer Hincha más Random",
+    candidates: [
+      {
+        name: "Víctor",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Tale",
+        img: "assets/images/tale.webp",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Caro",
+        img: "assets/images/femalePlaceholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Gamer",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Diego",
+        img: "assets/images/diego.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+  {
+    category: "Mejor Tweet",
+    candidates: [
+      {
+        name: "Bardeada a Tapia",
+        img: "assets/images/bardeada_a_tapia.jpg",
+        isFinalist: true,
+        isChampion: true,
+      },
+      {
+        name: "Bait Julián",
+        img: "assets/images/bait_julian_alvarez.jpg",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Nene de River",
+        img: "assets/images/placeholder.png",
+        isFinalist: true,
+        isChampion: false,
+      },
+      {
+        name: "Dibu Raphinha",
+        img: "assets/images/dibu_raphinha.jpg",
+        isFinalist: false,
+        isChampion: false,
+      },
+      {
+        name: "Souto Tendencia",
+        img: "assets/images/placeholder.png",
+        isFinalist: false,
+        isChampion: false,
+      },
+    ],
+  },
+];
